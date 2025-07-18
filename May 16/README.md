@@ -8,11 +8,11 @@ This project uses the AutoGen framework to create an assistant that can execute 
 - **Python 3.8+**: Ensure Python is installed on your system.
 - **Virtual Environment**: Recommended for isolating dependencies.
 - **Required Python Packages**:
-  - `pyautogen`: The AutoGen framework for creating conversational agents.
+  - `ag2`: The AutoGen framework for creating conversational agents.
   - `google-generativeai`: The package to interact with the Gemini API.
   Install these packages using:
   ```bash
-  pip install pyautogen google-generativeai
+  pip install ag2 google-generativeai
   ```
 - **Google Gemini API Key**:
   - Obtain an API key from the Google Cloud Console:
@@ -56,7 +56,7 @@ Follow these steps to set up and run the script:
 3. **Install Dependencies**:
    - Install the required packages:
      ```bash
-     pip install pyautogen google-generativeai
+     pip install ag2 google-generativeai
      ```
 
 4. **Set the API Key**:
